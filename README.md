@@ -1,5 +1,8 @@
 # CineMash AI - Full-Stack Production Architecture
 
+
+![CineMashAI Architecture](docs/architecture.svg)
+
 ## Overview
 
 CineMash AI is a production-ready Next.js 16 application that uses artificial intelligence to create unique movie fusions by combining elements from different films. The application features a modern full-stack architecture with Supabase PostgreSQL, real-time capabilities, and comprehensive accessibility support.
