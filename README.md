@@ -445,3 +445,12 @@ To ensure long-term stability without performance degradation, **Active Defragme
 ---
 
 Built with ❤️ and AI-powered movie magic
+
+## Database & Drizzle Scripts (`package.json`)
+
+| Command | Description |
+| :--- | :--- |
+| `npm run db:push` | Push Drizzle schema changes (`drizzle-kit push`) |
+| `npm run db:migrate` | Run Drizzle migrations (`drizzle-kit migrate`) |
+| `npm run db:studio` | Open Drizzle Studio (`drizzle-kit studio`) |
+| `npm run db:seed` | Seed database (`node scripts/seed.js`) |
