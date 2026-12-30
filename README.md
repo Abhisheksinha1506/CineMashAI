@@ -1,29 +1,5 @@
 # CineMash AI - Full-Stack Production Architecture
 
-![CineMashAI Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (TypeScript/HTML)"]
-        UI["package.json, FusionResultCard.tsx"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["calculateRetryDelay, withTimeout, StudioClient"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["HTTP/Fetch, PostgreSQL, React"]
-        Audit["[AUDIT] No container/Dockerfile spec"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
-
 ## Overview
 
 CineMash AI is a production-ready Next.js 16 application that uses artificial intelligence to create unique movie fusions by combining elements from different films. The application features a modern full-stack architecture with Supabase PostgreSQL, real-time capabilities, and comprehensive accessibility support.
